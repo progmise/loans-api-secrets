@@ -9,7 +9,7 @@ deploy as `sensitive` env vars onto a Vercel project. No application code.
 A Secrets component is the deployable projection of an app's *secret*
 runtime configuration: `secrets/<env>/secrets-<env>.yaml` declares the env
 -var names only; `sec-deploy` resolves each name against the platform
-credential store (Supabase Vault key `<NAME>__<ENV>`) and upserts it into
+credential store (Supabase Vault key `<APP>__<ENV>`) and upserts it into
 the target Vercel project as `sensitive`. The binding to the app is declared
 in the app-model OAM (`needs:` on the app, so secrets land before it
 deploys) plus this repo's `.deploy/cd/{env}/cd.yml` — the ci_ids matching
