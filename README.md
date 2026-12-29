@@ -30,7 +30,7 @@ secrets:
 ## Where the values live
 
 Secret values are loaded through the dashboard's **Seguridad** view into
-Supabase Vault under the key `<NAME>__<ENV>` (env uppercased — e.g.
+Supabase Vault under the key `<APP>__<ENV>` (env uppercased — e.g.
 `REDIS_PASSWORD__PRO`). The deploy workflow reads them server-side via
 `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY` and pipes them straight into
 the Vercel upsert — they are never committed, logged, or returned to the
